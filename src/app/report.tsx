@@ -1,12 +1,14 @@
 import { View, Text, ScrollView, TouchableOpacity } from "react-native";
-import { COLORS } from "@/constants/colors";
 import { Ionicons } from "@expo/vector-icons";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { styles } from "@/styles/style";
+import { useAppTheme } from "@/hooks/use-app-theme";
+import { useStyles } from "@/hooks/use-styles";
 import { REPORT_RANGES, REPORT_FIELDS  } from "@/constants/report";
 import { SectionHeader } from "@/components/section-header";
 
 export default function ReportScreen() {
+  const styles = useStyles();
+  const { colors } = useAppTheme();
   const selected = "Minggu ini";
   const checked = ["Total jam", "Total pendapatan"];
   return (
@@ -53,7 +55,7 @@ export default function ReportScreen() {
                     <Ionicons
                       name={isChecked ? "checkbox" : "square-outline"}
                       size={22}
-                      color={isChecked ? COLORS.primary : COLORS.textMuted}
+                      color={isChecked ? colors.primary : colors.textMuted}
                     />
                     <Text style={styles.checkText}>{label}</Text>
                   </TouchableOpacity>

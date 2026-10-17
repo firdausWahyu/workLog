@@ -1,13 +1,16 @@
 import { RadioOption } from "@/components/radio-option";
 import { SectionHeader } from "@/components/section-header";
 import { SUMMARY_STATS, DETAIL_STATS  } from "@/constants/summary";
-import { styles } from "@/styles/style";
+import { useAppTheme } from "@/hooks/use-app-theme";
+import { useStyles } from "@/hooks/use-styles";
 import { StatItem } from "@/types";
 import { Ionicons } from "@expo/vector-icons";
 import { ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function SummaryScreen() {
+    const styles = useStyles();
+    const { colors } = useAppTheme();
   return (
     <SafeAreaView style={styles.container} edges={["bottom", "left", "right"]}>
       <ScrollView showsVerticalScrollIndicator={false}>

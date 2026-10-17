@@ -1,5 +1,6 @@
 // Warna umum aplikasi
-export const COLORS = {
+export const LIGHT_COLORS = {
+
   background: "#F8FAFC",
   card: "#FFFFFF",
   border: "#E2E8F0",
@@ -7,34 +8,35 @@ export const COLORS = {
   textMuted: "#64748B",
   primary: "#4F46E5",
   white: "#FFFFFF",
-  play: "#10B981", // hijau
-  pause: "#F59E0B", // kuning
-  stop: "#EF4444", // merah
+  play: "#10B981",
+  pause: "#F59E0B",
+  stop: "#EF4444",
+
 } as const;
 
-// Warna tiap kategori aktivitas
-export const CATEGORY_COLORS = {
-  coding: "#4F46E5",
-  design: "#EC4899",
-  meeting: "#F59E0B",
-  bugfix: "#EF4444",
-} as const;
+export type ThemeColors = { [K in keyof typeof LIGHT_COLORS]: string };
 
-// Warna tiap proyek
-export const PROJECT_COLORS = {
-  alpha: "#0EA5E9",
-  skripsi: "#10B981",
-  clientA: "#8B5CF6",
-} as const;
+export const DARK_COLORS: ThemeColors = {
+  background: "#0F172A",
+  card: "#1E293B",
+  border: "#334155",
+  text: "#F1F5F9",
+  textMuted: "#94A3B8",
+  primary: "#6366F1",
+  white: "#FFFFFF",
+  play: "#10B981",
+  pause: "#F59E0B",
+  stop: "#EF4444",
+};
 
-// Warna tombol menu bawah
+// Warna tombol menu 
 export const MENU_COLORS = {
   summary: "#0EA5E9",
   report: "#10B981",
   settings: "#64748B",
 } as const;
 
-// Pilihan warna untuk menandai tanggal di kalender
+// Pilihan warna untuk  tanggal
 export const LOG_COLORS = [
   "#4F46E5",
   "#EC4899",
@@ -54,7 +56,7 @@ export const STAT_COLORS = {
   tax: "#F59E0B",
 } as const;
 
-// Warna ikon di layar Pengaturan
+// Warna di Pengaturan
 export const SETTING_COLORS = {
   user: "#0EA5E9",
   theme: "#8B5CF6",

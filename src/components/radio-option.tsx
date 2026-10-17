@@ -1,7 +1,8 @@
 import { Text, TouchableOpacity } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import { styles } from "@/styles/style";
-import { COLORS } from "@/constants/colors";
+
+import { useAppTheme } from "@/hooks/use-app-theme";
+import { useStyles } from "@/hooks/use-styles";
 
 type Props = {
   label: string;
@@ -9,6 +10,8 @@ type Props = {
 };
 
 export function RadioOption({ label, selected }: Props) {
+    const styles = useStyles();
+    const { colors } = useAppTheme();
   return (
     <TouchableOpacity style={styles.radioRow}>
       <Text style={[styles.radioText, selected && styles.radioTextSelected]}>
@@ -17,7 +20,7 @@ export function RadioOption({ label, selected }: Props) {
       <Ionicons
         name={selected ? "radio-button-on" : "radio-button-off"}
         size={24}
-        color={selected ? COLORS.primary : COLORS.textMuted}
+        color={selected ? colors.primary : colors.textMuted}
       />
     </TouchableOpacity>
   );
