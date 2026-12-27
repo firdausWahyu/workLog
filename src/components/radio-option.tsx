@@ -7,13 +7,14 @@ import { useStyles } from "@/hooks/use-styles";
 type Props = {
   label: string;
   selected: boolean;
+  onPress: () => void;
 };
 
-export function RadioOption({ label, selected }: Props) {
+export function RadioOption({ label, selected, onPress }: Props) {
     const styles = useStyles();
     const { colors } = useAppTheme();
   return (
-    <TouchableOpacity style={styles.radioRow}>
+    <TouchableOpacity style={styles.radioRow} onPress={onPress}>
       <Text style={[styles.radioText, selected && styles.radioTextSelected]}>
         {label}
       </Text>

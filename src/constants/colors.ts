@@ -54,6 +54,8 @@ export const STAT_COLORS = {
   earning: "#10B981",
   yearEarning: "#8B5CF6",
   tax: "#F59E0B",
+  bonus: "#14B8A6",
+  penalty: "#EF4444",
 } as const;
 
 // Warna di Pengaturan

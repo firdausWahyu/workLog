@@ -361,8 +361,55 @@ export const createStyles = (COLORS: ThemeColors) =>
       fontSize: 14,
       color: COLORS.text,
     },
+    holidayRow: {
+    flexDirection: "row",
+    gap: 12,
+    paddingVertical: 4,
+    },
+    holidayDate: {
+      width: 28,
+      fontSize: 14,
+      fontWeight: "700",
+      color: COLORS.stop,
+    },
+    holidayName: {
+      flex: 1,
+      fontSize: 14,
+      color: COLORS.text,
+    },
+      logRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    paddingVertical: 8,
+  },
+  logColor: {
+    width: 12,
+    height: 40,
+    borderRadius: 6,
+  },
+  pickerInput: {
+  flexDirection: "row",
+  alignItems: "center",
+  justifyContent: "space-between",
+},
+deleteButton: {
+  borderWidth: 1,
+  borderColor: COLORS.stop,
+  borderRadius: 16,
+  paddingVertical: 16,
+  alignItems: "center",
+  marginBottom: 24,
+},
+deleteText: {
+  color: COLORS.stop,
+  fontSize: 16,
+  fontWeight: "700",
+},
 
   });
 
 export const styles = StyleSheet.create({
  });
+
+ 

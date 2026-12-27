@@ -8,6 +8,10 @@ type Props = {
   placeholder: string;
   keyboardType?: KeyboardTypeOptions;
   multiline?: boolean;
+  value?: string;
+  onChangeText?: (text: string) => void;
+  secureTextEntry?: boolean;
+  autoCapitalize?: "none" | "sentences" | "words" | "characters";
 };
 
 export function FormField({
@@ -15,19 +19,27 @@ export function FormField({
   placeholder,
   keyboardType = "default",
   multiline = false,
+  value,
+  onChangeText,
+  secureTextEntry,
+  autoCapitalize,
 }: Props) {
   const styles = useStyles();
   const { colors } = useAppTheme();
   return (
     <View style={styles.fieldWrapper}>
       {label && <Text style={styles.label}>{label}</Text>}
-      <TextInput
-        style={[styles.input, multiline && styles.inputMultiline]}
-        placeholder={placeholder}
-        placeholderTextColor={colors.textMuted}
-        keyboardType={keyboardType}
-        multiline={multiline}
-      />
+        <TextInput
+          style={[styles.input, multiline && styles.inputMultiline]}
+          placeholder={placeholder}
+          placeholderTextColor={colors.textMuted}
+          keyboardType={keyboardType}
+          multiline={multiline}
+          value={value}
+          onChangeText={onChangeText}
+          secureTextEntry={secureTextEntry}
+          autoCapitalize={autoCapitalize}
+        />
     </View>
   );
 }
