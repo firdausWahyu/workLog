@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708725879060",
+    "project_id": "portofolio-c6b76",
+    "storage_bucket": "portofolio-c6b76.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708725879060:android:f9258f8d73fe5ef8e81201",
+        "android_client_info": {
+          "package_name": "com.farel.worklog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEKKfgEjbeNjLPIf5P3pi0FbR7PV4-p8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

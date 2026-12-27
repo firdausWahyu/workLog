@@ -8,5 +8,5 @@ export const REPORT_FIELDS: string[][] = [
   ["Jam", "Pendapatan"],
   ["Total jam", "Total pendapatan"],
   ["Pajak", "Denda"],
-  ["Asuransi", "Bonus"],
+  ["Bonus"],
 ];

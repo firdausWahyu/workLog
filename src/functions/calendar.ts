@@ -1,3 +1,5 @@
+import { MONTH_NAMES } from "@/constants/calendar";
+
 export function getMonthCells(year: number, month: number): (number | null)[] {
   const firstDayIndex = (new Date(year, month, 1).getDay() + 6) % 7;
 
@@ -13,4 +15,19 @@ export function getMonthCells(year: number, month: number): (number | null)[] {
   }
 
   return cells;
+}
+
+export function toDateKey(year: number, month: number, day: number): string {
+  const mm = String(month + 1).padStart(2, "0");
+  const dd = String(day).padStart(2, "0");
+  return `${year}-${mm}-${dd}`;
+}
+
+export function formatKeyLong(key: string): string {
+  const [year, month, day] = key.split("-").map(Number);
+  return `${day} ${MONTH_NAMES[month - 1]} ${year}`;
+}
+
+export function dateToKey(date: Date): string {
+  return toDateKey(date.getFullYear(), date.getMonth(), date.getDate());
 }
