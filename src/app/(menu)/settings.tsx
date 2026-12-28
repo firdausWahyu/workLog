@@ -198,29 +198,6 @@ async function handleRegisterToken() {
     />
   </View>
 
-  <TouchableOpacity
-    style={[styles.addJobButton, { marginTop: 12 }]}
-    onPress={handleTestNotification}
-  >
-    <Ionicons name="paper-plane-outline" size={20} color={colors.primary} />
-    <Text style={styles.addJobText}>Kirim notifikasi uji (5 detik)</Text>
-  </TouchableOpacity>
-
-  <TouchableOpacity
-    style={[styles.addJobButton, { marginTop: 12 }]}
-    onPress={handleRegisterToken}
-    disabled={registering}
-  >
-    {registering ? (
-      <ActivityIndicator color={colors.primary} />
-    ) : (
-      <>
-        <Ionicons name="key-outline" size={20} color={colors.primary} />
-        <Text style={styles.addJobText}>Daftarkan token push</Text>
-      </>
-    )}
-  </TouchableOpacity>
-
   {notifMessage && (
     <Text style={[styles.label, { marginTop: 12 }]}>{notifMessage}</Text>
   )}

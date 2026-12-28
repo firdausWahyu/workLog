@@ -91,7 +91,8 @@ export default function ReportScreen() {
       const data = prepare();
       if (data.rows.length === 0)
         throw new Error("Tidak ada log pada rentang ini");
-      await exportReportToExcel(buildReportRows(data, checked));
+      const result = await exportReportToExcel(buildReportRows(data, checked));
+      setMessage(result);
     } catch (e) {
       setMessage((e as Error).message);
     } finally {
